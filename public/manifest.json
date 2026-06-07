@@ -1,0 +1,21 @@
+{
+  "short_name": "徽学智行",
+  "name": "游皖揽胜·徽学智行",
+  "icons": [
+    {
+      "src": "/logo2.png",
+      "type": "image/png",
+      "sizes": "192x192"
+    },
+    {
+      "src": "/logo2.png",
+      "type": "image/png",
+      "sizes": "512x512"
+    }
+  ],
+  "start_url": "/",
+  "background_color": "#073034",
+  "theme_color": "#073034",
+  "display": "standalone",
+  "orientation": "portrait"
+}
